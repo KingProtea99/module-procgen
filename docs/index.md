@@ -2,9 +2,15 @@
 
 Seed-based placement for lockstep games: peers exchange one seed instead of a map, and every peer builds the same layout. Points in an area with a guaranteed minimum spacing, weighted picks and shuffles.
 
-- Version 0.1.0, engine 0.9, no required modules
+- Version 0.2.0, engine 0.9, no required modules
 - No state of its own: functions take a seed or your `Pcg32`
 - Simulation: `sim/Placement.h`
+
+## In the editor
+
+[Modules] > procgen > **Demo**, once the project's game code is built. The map one seed gives, drawn again with every slider: spacing, jitter, share of cells, weights and layers. The window ends with the code a game needs for it.
+
+![The procgen demo](images/demo.png)
 
 ## Adding
 
@@ -41,8 +47,9 @@ Points lie at `area.center.y`; drop them onto terrain with your own height looku
 
 Only `Pcg32` and float `+ - * /` in a fixed order, no `sqrt` or CRT trig, so results are the same on every platform the engine's determinism checks cover. Each cell always draws three numbers whether or not it is kept, which is why `keep` and `maxCount` never move other points.
 
-Baking a layout into a `.scene` in the editor for hand-tweaking is planned once modules can add editor tools (DECISIONS 2026-11-09).
+Baking a layout into a `.scene` in the editor for hand-tweaking is planned as a window of this module.
 
 ## Version history
 
+- 0.2.0: demo in the editor (`editor/`)
 - 0.1.0: first version
