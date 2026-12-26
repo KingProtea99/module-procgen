@@ -1,12 +1,14 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name procgen
-version 0.2.0
+version 0.2.1
 engine 0.9
 title Procedural placement
 summary Places trees, rocks or items on a map from a seed
 category world
 features Same result from the same seed | Minimum spacing | Weighted picks and shuffles
+summary.ko 시드 하나로 나무, 바위, 아이템을 맵에 배치
+features.ko 같은 시드면 같은 결과 | 최소 간격 보장 | 가중치 뽑기와 섞기
 tags gameplay map
 icon map
 requires

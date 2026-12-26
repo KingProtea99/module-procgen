@@ -1,8 +1,8 @@
 # Procedural placement
 
-Seed-based placement for lockstep games: peers exchange one seed instead of a map, and every peer builds the same layout. Points in an area with a guaranteed minimum spacing, weighted picks and shuffles.
+Places trees, rocks, items or spawn points on a map from one number, the seed. Players share the seed instead of the map, and everyone gets the same layout. Points keep a minimum distance, and what stands on them is picked by weight.
 
-- Version 0.2.0, engine 0.9, no required modules
+- Version 0.2.1, engine 0.9, no required modules
 - No state of its own: functions take a seed or your `Pcg32`
 - Simulation: `sim/Placement.h`
 
@@ -51,5 +51,6 @@ Baking a layout into a `.scene` in the editor for hand-tweaking is planned as a 
 
 ## Version history
 
+- 0.2.1: short summary, features, Korean text, cover and demo clip for the registry site
 - 0.2.0: demo in the editor (`editor/`)
 - 0.1.0: first version
