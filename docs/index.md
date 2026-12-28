@@ -12,6 +12,21 @@ Places trees, rocks, items or spawn points on a map from one number, the seed. P
 
 ![The procgen demo](images/demo.png)
 
+## Designer surface
+
+Registers no system: it runs once when the match starts and has nothing to step. A designer gets its numbers when the game keeps a `procgen::Scatter` in its `Tuning` ("Usage" below).
+
+| | |
+|---|---|
+| Attaches to | nothing by itself (`game.compose` can't `use` it) |
+| Numbers | `procgen::Scatter` in `assets/game.tuning`: `spacing`, `jitter`, `keep`. Try them in [Modules] > procgen > **Demo** first |
+| Rows | none |
+| Scene objects | the area to fill, if the game reads one from its scene |
+| Events | none |
+| Actions | none |
+| UI bindings | none |
+| Rule conditions and effects | none |
+
 ## Adding
 
 ```
